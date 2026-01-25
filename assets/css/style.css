@@ -726,10 +726,7 @@ section .container {
 /* Default certification icons (green) */
 .certifications .cert-meta i {
   font-size: 18px;
-  color: #18d26e; /* green accent */
-}
-
-
+  color: #18d26e; /* green accent */}
 
 /*--------------------------------------------------------------
 # Interests
