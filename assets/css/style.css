@@ -542,6 +542,187 @@ section .container {
 .interests .icon-box h3 span{
   font-weight: 400;               /* details normal */
 }
+/* ==============================
+   Certifications Timeline
+   ============================== */
+
+.certifications .cert-timeline {
+  position: relative;
+  margin-top: 12px;
+  padding-left: 24px;
+}
+
+.certifications .cert-timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(24, 210, 110, 0.35); /* green accent */
+}
+
+.certifications .cert-item {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.certifications .cert-dot {
+  position: absolute;
+  left: -2px;
+  top: 20px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #18d26e;
+  box-shadow: 0 0 0 6px rgba(24, 210, 110, 0.18);
+}
+
+.certifications .cert-card {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+
+.certifications .cert-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.certifications .cert-meta i {
+  font-size: 18px;
+  color: #18d26e;
+}
+
+.certifications .cert-date {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.75);
+  letter-spacing: 0.4px;
+}
+
+.certifications .cert-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 400; /* normal by default */
+}
+
+.certifications .cert-card h3 strong {
+  font-weight: 700; /* only title bold */
+}
+
+.certifications .cert-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+  .certifications .cert-timeline {
+    padding-left: 20px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Certifications Timeline Style
+--------------------------------------------------------------*/
+
+  .certifications .cert-timeline{
+    position: relative;
+    margin-top: 10px;
+    padding-left: 22px;
+  }
+
+  .certifications .cert-timeline:before{
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: rgba(24, 210, 110, 0.35); /* green accent */
+  }
+
+  .certifications .cert-item{
+    position: relative;
+    display: flex;
+    gap: 14px;
+    margin: 0 0 18px 0;
+  }
+
+  .certifications .cert-dot{
+    position: absolute;
+    left: -1px;
+    top: 18px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #18d26e; /* green accent */
+    box-shadow: 0 0 0 5px rgba(24, 210, 110, 0.18);
+  }
+
+  .certifications .cert-card{
+    width: 100%;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+
+  .certifications .cert-meta{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+    opacity: 0.95;
+  }
+
+  .certifications .cert-meta i{
+    font-size: 18px;
+    color: #18d26e;
+  }
+
+  .certifications .cert-date{
+    font-size: 13px;
+    letter-spacing: 0.4px;
+    color: rgba(255,255,255,0.75);
+  }
+
+  .certifications .cert-card h3{
+    margin: 0 0 6px 0;
+    font-size: 16px;
+    line-height: 1.25;
+    font-weight: 400; /* default normal */
+  }
+
+  .certifications .cert-card h3 strong{
+    font-weight: 700; /* only title bold */
+  }
+
+  .certifications .cert-card p{
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+    color: rgba(255,255,255,0.75);
+  }
+
+  @media (max-width: 768px){
+    .certifications .col-lg-10{
+      padding-right: 12px;
+      padding-left: 12px;
+    }
+    .certifications .cert-card{
+      border-radius: 10px;
+    }
+  }
 
 /*--------------------------------------------------------------
 # Interests
