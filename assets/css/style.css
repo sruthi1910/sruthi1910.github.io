@@ -512,6 +512,36 @@ section .container {
   transition: 0.9s;
   background-color: #18d26e;
 }
+/* ---------------------------------------------------------------
+#Technical Competencies: equal-size boxes + typography 
+--------------------------------------------------------------- */
+.interests .icon-box{
+  min-height: 110px;              /* equal height */
+  display: flex;
+  align-items: center;            /* vertical alignment */
+  padding: 18px 20px;             /* consistent padding */
+}
+
+.interests .icon-box i{
+  font-size: 28px;                /* consistent icon size */
+  line-height: 1;
+  margin-right: 12px;
+}
+
+.interests .icon-box h3{
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 400;               /* default normal */
+}
+
+.interests .icon-box h3 strong{
+  font-weight: 700;               /* only heading bold */
+}
+
+.interests .icon-box h3 span{
+  font-weight: 400;               /* details normal */
+}
 
 /*--------------------------------------------------------------
 # Interests
