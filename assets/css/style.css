@@ -842,6 +842,60 @@ section .container {
 /*--------------------------------------------------------------
 # Resume
 --------------------------------------------------------------*/
+/* Resume header: aligns title on left and download button on right */
+.resume .resume-header{
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.resume .resume-header-left p{
+  margin: 0;
+}
+
+/* Download button: matches dark + neon green theme */
+.resume .btn-resume-download{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(24, 210, 110, 0.55);
+  background: rgba(24, 210, 110, 0.10);
+  color: #18d26e;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s ease;
+  white-space: nowrap;
+}
+
+.resume .btn-resume-download i{
+  font-size: 18px;
+  color: #18d26e;
+}
+
+.resume .btn-resume-download:hover{
+  background: rgba(24, 210, 110, 0.18);
+  border-color: rgba(24, 210, 110, 0.85);
+  transform: translateY(-1px);
+}
+
+/* Mobile: button drops below header and becomes full-width */
+@media (max-width: 576px){
+  .resume .resume-header{
+    align-items: flex-start;
+  }
+  .resume .resume-header-right{
+    width: 100%;
+  }
+  .resume .btn-resume-download{
+    width: 100%;
+    justify-content: center;
+  }
+}
+
 .resume .resume-title {
   font-size: 26px;
   font-weight: 700;
