@@ -46,7 +46,7 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px;position:relative;z-index:1}
 
   /* top bar */
-  .topbar{position:sticky;top:0;z-index:40;background:rgba(18,19,15,.86);border-bottom:1px solid var(--line)}
+  .topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
   .topbar .in{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;gap:16px;padding:11px 26px}
   .brand{white-space:nowrap;font-family:var(--mono);font-size:12.5px;color:var(--text);display:flex;align-items:center;gap:9px;letter-spacing:.01em}
   .brand .live{width:7px;height:7px;border-radius:50%;background:var(--accent)}
@@ -88,7 +88,7 @@
   .hero-social a:hover{color:var(--accent)}
 
   /* terminal / console */
-  #console{padding:14px 0 58px}
+  #console{padding:14px 0 36px}
   #console .term{max-width:900px}
   .term{background:var(--panel);border:1px solid var(--line);border-radius:4px;overflow:hidden}
   .term-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--panel-2);border-bottom:1px solid var(--line)}
@@ -102,6 +102,7 @@
   .cursor{display:inline-block;width:8px;height:1.05em;background:var(--accent);vertical-align:-2px;animation:blink 1.1s steps(1) infinite}
   @media (prefers-reduced-motion:reduce){.cursor{animation:none}}
   .live{display:flex;align-items:center;gap:8px;margin-top:2px}
+  .live input:focus,.live input:focus-visible{outline:none}
   .live input{flex:1;background:transparent;border:0;color:var(--text);font-family:var(--mono);font-size:13.5px;caret-color:var(--accent);padding:2px 0}
   .hint{color:var(--faint);font-size:12px;margin-top:14px}
   .hint kbd{background:var(--panel-2);border:1px solid var(--line2);border-radius:3px;padding:1px 7px;color:var(--accent);font-size:11px}
@@ -115,8 +116,10 @@
   @media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}}
 
   /* sections */
-  section{padding:58px 0}
-  .sec-head{margin-bottom:26px}
+  section{padding:34px 0}
+  section>:last-child,.sec-head:last-child,.skgroup:last-child,.tl-item:last-child{margin-bottom:0}
+  @media (max-width:640px){section{padding:26px 0}}
+  .sec-head{margin-bottom:22px}
   .sec-idx,.eyebrow{display:none}
   h2{font-family:var(--disp);font-weight:600;font-size:clamp(28px,4.4vw,38px);letter-spacing:-.01em;color:var(--text);margin:0;padding-bottom:14px;border-bottom:1px solid var(--line)}
   .lead{font-size:15.5px;color:var(--muted);margin:16px 0 0;max-width:62ch}
